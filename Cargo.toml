@@ -1,0 +1,16 @@
+[package]
+name = "remote-id-serial"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Parse and check ANSI/CTA-2063-A drone serial numbers (the serial in a Remote ID broadcast) and name the maker behind the manufacturer code, from the FAA Remote ID declarations. no_std, no dependencies."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Mattbusel/remote-id-serial"
+homepage = "https://uas.tensorust.com/?channel=remote-id-serial-crate&utm_source=remote-id-serial-crate"
+documentation = "https://docs.rs/remote-id-serial"
+readme = "README.md"
+keywords = ["remote-id", "drone", "uas", "faa", "opendroneid"]
+categories = ["no-std", "parser-implementations", "aerospace"]
+exclude = ["scripts/", ".github/"]
+
+[dependencies]
