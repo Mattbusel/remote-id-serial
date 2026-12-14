@@ -11,6 +11,6 @@ documentation = "https://docs.rs/remote-id-serial"
 readme = "README.md"
 keywords = ["remote-id", "drone", "uas", "faa", "opendroneid"]
 categories = ["no-std", "parser-implementations", "aerospace"]
-exclude = ["scripts/", ".github/"]
+exclude = ["scripts/", ".github/", "jsr/"]
 
 [dependencies]

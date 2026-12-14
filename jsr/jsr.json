@@ -1,0 +1,7 @@
+{
+  "name": "@tensorust/remote-id-serial",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": "./mod.ts",
+  "publish": { "include": ["mod.ts", "codes.ts", "README.md", "LICENSE"] }
+}
